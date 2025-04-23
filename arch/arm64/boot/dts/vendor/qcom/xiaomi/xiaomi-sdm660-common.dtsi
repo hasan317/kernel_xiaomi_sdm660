@@ -5,6 +5,18 @@
 	};
 };
 
+&pm660l_rgb_led {
+	red {
+		label = "white";
+	};
+	green {
+		status = "disabled";
+	};
+	blue {
+		status = "disabled";
+	};
+};
+
 &soc {
 	restart@10ac000 {
 		qcom,force-warm-reboot;
