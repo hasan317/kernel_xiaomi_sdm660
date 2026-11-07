@@ -2563,7 +2563,7 @@ static void qpnp_timed_enable_worker(struct work_struct *work)
 		time_ms = 10;
 
 	if ((time_ms >= 30) || (time_ms != 11) || (time_ms != 15) || (time_ms != 20)) {
-		vmax_mv = 2204;
+		vmax_mv = hap->vmax_mv;
 		qpnp_hap_vmax_config(hap, vmax_mv, false);
 		hap->play_mode = QPNP_HAP_DIRECT;
 	} else {
@@ -2576,7 +2576,7 @@ static void qpnp_timed_enable_worker(struct work_struct *work)
 			else if (time_ms == 11)
 				qpnp_hap_buffer_config(hap, hap->wave_samp, true);
 
-		vmax_mv = 2204;
+		vmax_mv = hap->vmax_mv;
 		qpnp_hap_vmax_config(hap, vmax_mv, false);
 
 		hap->play_mode = QPNP_HAP_BUFFER;

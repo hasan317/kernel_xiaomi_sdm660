@@ -80,7 +80,7 @@
 
 &pm660_haptics {
 	qcom,actuator-type = "erm";
-	qcom,vmax-mv = <3000>;
+	qcom,vmax-mv = <1800>;
 };
 
 /* sdm636-mtp.dtsi diff */
